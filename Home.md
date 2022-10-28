@@ -1,11 +1,9 @@
-
 # Compose Camp 2022 for Beginner Wiki
-### 목차
 [1. Github 활용방법](##1.-Github-활용방법-⚙️)  
-[2. Android 개발 관련 이슈](#2.-Android-개발-관련-이슈)
+[2. Android 개발 과정](##2.-Android-개발-과정)  
+[3. FAQ](##3.-FAQ)  
 
-
-## 1. Github 활용방법 ⚙️
+## 1. Github 활용방법 ⚙️ 
 ### 1.1 Repository fork 하기
 1. Github 로그인 후 위 사진처럼 ComposeCamp2022-for-Beginners 페이지 우측 상단에 Fork를 클릭!!
 ![](https://i.imgur.com/rQyQ7M1.png)
@@ -35,7 +33,7 @@
 (TBD)
 모든 코드랩 과정 및 push가 완료 후 "main" 브랜치로 Pull Request를 작성해 제출해주세요!
 
-## 2. Android 개발 관련 이슈
+## 2. Android 개발 과정
 ### 2.1. Kotlin & Compose 버전 확인
 1. Kotlin 버전 확인
 Perferences -> Languages & Frameworks -> Kotlin
@@ -67,4 +65,5 @@ android {
 ```   
 
 
-#  FAQ
+## 3. FAQ
+(TBD)
