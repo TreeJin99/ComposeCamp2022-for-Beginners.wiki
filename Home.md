@@ -1,11 +1,11 @@
 
 # Compose Camp 2022 for Beginner Wiki
 ### 목차
-[1. Github 활용방법](#1.-Github-활용방법)
+[1. Github 활용방법](##1.-Github-활용방법-⚙️)  
 [2. Android 개발 관련 이슈](#2.-Android-개발-관련-이슈)
 
 
-## 1. Github 활용방법 ⚙️ 
+## 1. Github 활용방법 ⚙️
 ### 1.1 Repository fork 하기
 1. Github 로그인 후 위 사진처럼 ComposeCamp2022-for-Beginners 페이지 우측 상단에 Fork를 클릭!!
 ![](https://i.imgur.com/rQyQ7M1.png)
