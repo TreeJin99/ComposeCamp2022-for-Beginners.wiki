@@ -1,7 +1,6 @@
 # Compose Camp 2022 for Beginner Wiki
-[1. Github 활용방법](##1.-Github-활용방법-⚙️)  
-[2. Android 개발 과정](##2.-Android-개발-과정)  
-[3. FAQ](##3.-FAQ)  
+기술적인 부분을 보다 자세하게 안내드리기 위한 Compose Camp의 위키 페이지입니다.🎉  
+우측 목차를 활용하시면 원하는 정보를 보다 빠르게 확인하실 수 있습니다.
 
 ## 1. Github 활용방법 ⚙️ 
 ### 1.1 Repository fork 하기
@@ -66,4 +65,4 @@ android {
 
 
 ## 3. FAQ
-(TBD)
+상시 추가 예정 (TBD)
